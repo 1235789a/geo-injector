@@ -1,0 +1,25 @@
+// tailwind.config.js
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      fontFamily: {
+        sans: ['Inter', 'sans-serif'],
+        mono: ['Geist Mono', 'monospace'],
+      }
+    },
+  },
+  plugins: [],
+}
+
+// wrangler.toml
+name = "geo-backend"
+main = "src/index.ts"
+compatibility_date = "2024-04-01"
+
+[vars]
+GEMINI_API_KEY = "AIzaSyBufmvg55pbcmpZdqEvxAq2UeYFLVTf4B8"
